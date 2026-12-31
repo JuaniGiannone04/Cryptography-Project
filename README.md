@@ -1,4 +1,4 @@
-# Criptography Project
+# Cryptography Project
 
 Estructura inicial para un proyecto Java orientado a objetos que podrá reunir
 distintos algoritmos criptográficos y operaciones sobre palabras y textos. Este
@@ -48,4 +48,3 @@ src/
 Cuando se implementen los algoritmos, el diseño podrá definir operaciones
 comunes de cifrado y descifrado para los algoritmos reversibles. Las funciones
 hash son de una sola vía y no ofrecen descifrado.
-# Cryptography-Project
